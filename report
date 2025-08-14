@@ -1,0 +1,62 @@
+ Identify and Remove Suspicious Browser Extensions
+
+Objective
+
+The objective of this task is to review all installed browser extensions, identify any that may be unused or suspicious, remove unnecessary ones, and document the findings.
+This process helps maintain browser security, performance, and privacy.
+
+  Steps Based on Mini Guide
+1. Open your browser’s extension/add-ons manager
+
+Accessed Firefox's extension manager by navigating to about:addons.
+This displayed all currently installed extensions.
+
+2. Review all installed extensions carefully
+
+Checked each extension’s name, developer, version, and installation source to verify legitimacy and necessity.
+
+3. Check permissions and reviews for each extension
+
+Reviewed permissions for each extension, focusing on sensitive access such as “Read and change all data on websites”.
+Checked Mozilla Add-ons reviews and ratings for any red flags.
+
+4. Identify any unused or suspicious extensions
+
+No suspicious or unused extensions were found.
+All installed extensions were recognized and actively used for development or security testing purposes.
+
+5. Remove suspicious or unnecessary extensions
+
+No extensions were removed as all were verified as safe and required for ongoing tasks.
+
+6. Restart browser and check for performance improvements
+
+Restarted Firefox to apply any changes.
+Performance remained stable with no degradation noted.
+
+7. Research how malicious extensions can harm users
+
+Malicious extensions can:
+
+Steal sensitive data (passwords, credit card details)
+
+Track browsing history
+
+Inject advertisements or redirect to phishing sites
+
+Download additional malware
+
+8. Document steps taken and extensions removed
+
+This document serves as a complete record of the task.
+All extensions were reviewed, their details logged, and security evaluations made.
+No removals were necessary.
+
+Extension Review Summary
+
+  | Extension Name                  |  Version / Updated          | Permissions                                  | Purpose                                              |	Risk Assessment
+--|---------------------------------|-----------------------------|----------------------------------------------|------------------------------------------------------|-------------------------------------------------------------
+  | Cookie-Editor   	              |  v1.13.0 – Feb 24, 2024	    | DevTools, tabs; optional full-site access	   | Manage, edit, import/export cookies	                | Trusted, disable when not needed due to full-site access
+  | OWASP Penetration Testing Kit   |  v9.2.3 – Jun 11, 2025	    | Notifications, tabs, full-site access        | AppSec toolkit for DAST, SAST, IAST, proxy testing   | Safe for controlled testing; avoid on production
+  | retire.js	                      |  v2.1.7 – Aug 3, 2025	      | Tabs, full-site access                       | Detect vulnerable JavaScript libraries	              | Useful for dev work; keep updated
+  | Wappalyzer                      |  v6.10.85 – Jul 21, 2025    | Tabs, full-site access	                     |  Identify website technologies	                      | Reputable but recent alert flagged it; monitor updates
